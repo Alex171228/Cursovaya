@@ -1,0 +1,77 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment
+.env
+.venv
+env/
+venv/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+article_docx_review/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database (legacy SQLite — no longer used)
+users.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker volumes / data
+mongo_data/
+redis_data/
+
+# Static files (build output)
+static/
+
+
+# Legacy stack
+archive/
+legacy_monolith/
+docker-compose.legacy.yml
+Dockerfile.frontend.legacy
+Dockerfile.legacy
+nginx.legacy.conf
+.idea/
+
+# Legacy stack
+archive/
+legacy_monolith/
+docker-compose.legacy.yml
+Dockerfile.frontend.legacy
+Dockerfile.legacy
+nginx.legacy.conf
+
+# Local generated files
+article_docx_review/
+.pytest_cache/
+__pycache__/
+node_modules/
+users.db
+.venv/
+venv/
